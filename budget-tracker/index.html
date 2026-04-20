@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Budget Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="main">
+
+  <h1>💰 Smart Budget Tracker</h1>
+  <p class="subtitle">Track your income and expenses easily</p>
+
+  <!-- summary cards -->
+  <div class="cards">
+    <div class="card income">
+      <p>Total Income</p>
+      <h2>₹ <span id="inc">0</span></h2>
+    </div>
+
+    <div class="card expense">
+      <p>Total Expenses</p>
+      <h2>₹ <span id="exp">0</span></h2>
+    </div>
+
+    <div class="card balance">
+      <p>Available Balance</p>
+      <h2>₹ <span id="bal">0</span></h2>
+    </div>
+  </div>
+
+  <!-- form -->
+  <div class="form-box">
+
+    <label>Transaction Name</label>
+    <input id="text" placeholder="e.g. Salary, Food, Rent">
+
+    <label>Amount (₹)</label>
+    <input id="amt" type="number" placeholder="Enter amount">
+
+    <label>Date</label>
+    <input type="date" id="date">
+
+    <label>Type</label>
+    <select id="type">
+      <option value="income">Income</option>
+      <option value="expense">Expense</option>
+    </select>
+
+    <label>Category</label>
+    <select id="cat">
+      <option>Food</option>
+      <option>Travel</option>
+      <option>Shopping</option>
+      <option>Bills</option>
+      <option>Other</option>
+    </select>
+
+    <button onclick="add()">+ Add Transaction</button>
+  </div>
+
+  <h3>📊 Spending Overview</h3>
+  <canvas id="chart"></canvas>
+
+  <h3>📄 Transaction History</h3>
+  <ul id="list"></ul>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
